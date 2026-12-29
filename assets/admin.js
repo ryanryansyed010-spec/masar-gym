@@ -9,7 +9,7 @@
   var LS_UNLOCK = "masargym_admin_v1";
 
   var $ = function (s) { return document.querySelector(s); };
-  var state = { code: "", subs: [], stats: null };
+  var state = { code: "", subs: [], stats: null, timer: null, fetching: false };
 
   function money(n) { return (Math.round(Number(n) || 0)).toLocaleString("ar-EG") + " " + (CFG.currency || "ج.م"); }
   function esc(s) {
@@ -54,6 +54,7 @@
     $("#gate").hidden = true;
     $("#panel").hidden = false;
     load();
+    startAuto();
   }
 
   function tryGate() {
@@ -74,15 +75,47 @@
     });
   }
 
-  function load() {
+  function clockNow() {
+    try {
+      return new Intl.DateTimeFormat("ar-EG", { timeZone: "Africa/Cairo", hour: "2-digit", minute: "2-digit" }).format(new Date());
+    } catch (e) {
+      return new Date().toTimeString().slice(0, 5);
+    }
+  }
+
+  function load(silent) {
     if (!state.code) { return; }
-    $("#countLine").textContent = "بنجيب الاشتراكات…";
+    if (state.fetching) { return; }
+    state.fetching = true;
+    if (!silent) { $("#countLine").textContent = "بنجيب الاشتراكات…"; }
     Promise.all([admin("stats"), admin("list")]).then(function (r) {
+      state.fetching = false;
       state.stats = r[0] && r[0].ok ? r[0] : null;
       state.subs = (r[1] && r[1].ok && r[1].subs) ? r[1].subs : [];
       renderStats();
       renderSubs();
+      var lu = $("#lastUpd");
+      if (lu) { lu.textContent = state.stats ? ("آخر تحديث " + clockNow()) : ""; }
     });
+  }
+
+  /* تحديث أوتوماتيك: كل 30 ثانية، وبس لما التاب مفتوح ومفيش حاجة بتتعدل */
+  var AUTO_MS = 30000;
+  function busyUi() {
+    if (document.hidden) { return true; }
+    var a = document.activeElement;
+    if (a && a.closest && a.closest("#tbl")) { return true; }
+    var hb = $("#histBox");
+    if (hb && !hb.hidden) { return true; }
+    return false;
+  }
+  function autoTick() {
+    if (busyUi()) { return; }
+    load(true);
+  }
+  function startAuto() {
+    if (state.timer) { return; }
+    state.timer = setInterval(autoTick, AUTO_MS);
   }
 
   function renderStats() {
@@ -241,7 +274,11 @@
   $("#gateBtn").addEventListener("click", tryGate);
   $("#code").addEventListener("keydown", function (e) { if (e.key === "Enter") { tryGate(); } });
   $("#csvBtn").addEventListener("click", exportCSV);
-  $("#reloadBtn").addEventListener("click", load);
+  $("#reloadBtn").addEventListener("click", function () { load(); });
+
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden && state.code) { load(true); }
+  });
 
   var unlocked = false, saved = "";
   try { unlocked = sessionStorage.getItem(LS_UNLOCK) === "1"; saved = sessionStorage.getItem(LS_CODE) || ""; } catch (e) {}
