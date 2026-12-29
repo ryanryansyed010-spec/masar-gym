@@ -29,7 +29,7 @@ window.SITE_CONFIG = {
   },
 
   // ٤ب) خدمة الاشتراكات (Apps Script) — رابط الـ /exec بعد النشر
-  apiUrl: "",
+  apiUrl: "https://script.google.com/macros/s/AKfycbyacU0T_i58vQon6JjnX6ZOSXR7ol31RNHBQnYGYWJhiFr6HmSAwzZXiptPA1uzY4RF/exec",
 
   // ٤ج) كود صفحة الإدارة (بيتأكد في السكربت نفسه: ADMIN_CODE)
   adminCode: "MASAR2027",
