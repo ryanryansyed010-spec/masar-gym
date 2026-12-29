@@ -273,10 +273,17 @@
       return '<option value="' + esc(x.name) + '">' + esc(x.name) + '</option>';
     }).join("");
 
-    var today = new Date();
-    var iso = today.toISOString().slice(0, 10);
+    var iso = cairoToday();
     $("#jStart").value = iso;
     $("#jStart").min = iso;
+  }
+
+  function cairoToday() {
+    try {
+      return new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo" }).format(new Date());
+    } catch (e) {
+      return new Date().toISOString().slice(0, 10);
+    }
   }
 
   function currentPkg() {
@@ -394,6 +401,9 @@
     $("#joinBtn").disabled = true;
 
     var no = newSubNo();
+    var link = waLink(subMessage(f, p, no));
+    var win = null;
+    try { win = window.open(link, "_blank"); } catch (e) { win = null; }
     var payload = {
       action: "subscribe", no: no, name: f.name, phone: f.phone, pkg: p.name,
       months: p.months, price: p.price, start: f.start, trainer: f.trainer, branch: f.branch, note: f.note
@@ -402,8 +412,9 @@
     apiPost(payload).then(function () {
       try { localStorage.setItem(LS_SUB, JSON.stringify({ no: no, phone: f.phone })); } catch (e) {}
       $("#subNo").hidden = false;
-      $("#subNo").textContent = "رقم اشتراكك المؤقت: " + no;
-      window.open(waLink(subMessage(f, p, no)), "_blank");
+      $("#subNo").innerHTML = "رقم اشتراكك المؤقت: <b>" + esc(no) + "</b> — " +
+        '<a href="' + esc(link) + '" target="_blank" rel="noopener">لو واتساب مفتحش، دوس هنا</a>';
+      if (!win) { try { window.open(link, "_blank"); } catch (e) {} }
       toast("بعتنا اشتراكك على واتساب — " + no);
       initTrack();
       state.busy = false;
