@@ -3,170 +3,307 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>مسار جيم — صالة رياضية</title>
-<meta name="description" content="مسار جيم: صالة رياضية بباقات شهرية وربع وسنوي، حصص جماعية كل يوم ومدربين معتمدين. اشترك على واتساب.">
-<meta name="theme-color" content="#fbf7f1" id="themeColor">
+<title>BARAA GYM — صالة رياضية في كفر منصور</title>
+<meta name="description" content="BARAA GYM: صالة رياضية بفرعين للشباب والبنات في كفر منصور — باقات شهرية وربع وسنوي، حصص جماعية كل يوم، ومدربين معتمدين. أول حصة تجريبية مجانًا.">
+<meta name="theme-color" content="#f7f4ef">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="مسار جيم">
+<meta property="og:site_name" content="BARAA GYM">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:url" content="https://ryanryansyed010-spec.github.io/masar-gym/">
-<meta property="og:title" content="مسار جيم — صالة رياضية">
-<meta property="og:description" content="باقات اشتراك، حصص جماعية كل يوم، ومدربين معتمدين. اختار باقتك وابعتلنا على واتساب.">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c0552b'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Tahoma,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3Eم%3C/text%3E%3C/svg%3E">
-<script>
-  (function () {
-    var t = "";
-    try { t = localStorage.getItem("masargym_theme") || ""; } catch (e) {}
-    if (t !== "dark" && t !== "light") {
-      t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
-    }
-    document.documentElement.setAttribute("data-theme", t);
-  })();
-</script>
-<link rel="stylesheet" href="assets/styles.css?v=2">
+<meta property="og:title" content="BARAA GYM — صالة رياضية">
+<meta property="og:description" content="باقات اشتراك، حصص جماعية كل يوم، ومدربين معتمدين. احجز حصتك التجريبية المجانية.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315181b'/%3E%3Ctext x='32' y='44' font-size='30' font-family='Tahoma,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 
 <header class="hdr">
-  <div class="hdr-in">
+  <div class="wrap hdr-in">
     <a class="brand" href="#top">
-      <span class="brand-mark" id="brandMark">م</span>
+      <span class="brand-mark" id="brandMark">B</span>
       <span class="brand-txt">
-        <strong id="brandName">مسار جيم</strong>
-        <small id="brandTag">صالة رياضية</small>
+        <strong id="brandName">BARAA GYM</strong>
+        <small id="brandTag">صالة رياضية — كفر منصور</small>
       </span>
     </a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#packages">الباقات</a>
+      <a href="#schedule">جدول الحصص</a>
+      <a href="#coaches">المدربين</a>
+      <a href="#place">المكان</a>
+      <a href="#contact">تواصل</a>
+    </nav>
     <div class="hdr-actions">
-      <button class="icon-btn theme-btn" id="themeBtn" aria-label="الوضع الليلي" aria-pressed="false">
-        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 14.7A8.7 8.7 0 0 1 9.3 3.4a8.7 8.7 0 1 0 11.3 11.3Z"/></svg>
-        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.1M12 19.3v2.1M4.6 4.6 6 6M18 18l1.4 1.4M2.6 12h2.1M19.3 12h2.1M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
-      </button>
-      <a class="btn btn-wa" id="waTop" href="#join" style="padding:8px 14px;font-size:13px">اشترك</a>
+      <a class="btn btn-terra btn-sm" id="waTop" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.9.52 3.68 1.44 5.2L2 22l5.1-1.6a9.8 9.8 0 0 0 4.94 1.34c5.44 0 9.84-4.4 9.84-9.84C21.89 6.4 17.49 2 12.04 2Zm5.76 13.9c-.24.68-1.4 1.3-1.93 1.35-.5.05-.98.22-3.36-.7-2.86-1.12-4.68-4.05-4.82-4.24-.14-.2-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.26-.29.57-.36.77-.36l.55.01c.18 0 .42-.07.65.5.24.57.82 1.99.9 2.13.07.15.12.32.02.51-.1.2-.15.32-.3.49-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2 1.11.99 2.05 1.3 2.34 1.44.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.13.07.73-.17 1.41Z"/></svg>
+        <span>احجز حصة تجريبية</span>
+      </a>
     </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- ===== البانر ===== -->
-  <section class="hero" id="banner">
-    <div class="hero-glow"></div>
-    <p class="hero-eyebrow" id="heroEyebrow">صالة رياضية</p>
-    <h1 id="heroTitle">اشترك وابدأ من بكرة</h1>
-    <p class="hero-text" id="heroText"></p>
-    <div class="hero-actions">
-      <a class="btn btn-light" href="#join" id="heroCta">شوف الباقات</a>
-      <span class="hero-chip" id="heroChip">أول حصة تجريبية مجانًا</span>
+  <!-- ===== الهيرو ===== -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="assets/img/g-hero.jpg" alt="صالة BARAA GYM من الداخل" width="1200" height="800" fetchpriority="high">
+    </div>
+    <div class="wrap hero-in">
+      <div>
+        <span class="hero-tag">صالة رياضية · <span id="heroArea">كفر منصور — بني سويف</span></span>
+        <h1>اتمرن في مكان <em>نضيف وقريب</em></h1>
+        <p class="hero-lead" id="heroLead">فرعين في كفر منصور، مواعيد منفصلة للشباب والبنات، أجهزة حديد وكارديو وحصص جماعية كل يوم. اختار باقتك واحجز حصتك التجريبية المجانية.</p>
+        <div class="hero-cta">
+          <a class="btn btn-terra" href="#packages">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+            شوف الباقات
+          </a>
+          <a class="btn btn-light" href="#join">احجز تجريبية مجانية</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>2</strong><span>فرعين للشباب والبنات</span></div>
+          <div><strong id="factClasses">15</strong><span>حصة في الأسبوع</span></div>
+          <div><strong id="factCoaches">5</strong><span>مدربين معتمدين</span></div>
+        </div>
+      </div>
+      <div class="hero-cards">
+        <figure><img src="assets/img/g-dumbbells.jpg" alt="أجهزة حديد" width="700" height="900" loading="lazy"><figcaption>قاعة الحديد</figcaption></figure>
+        <figure><img src="assets/img/g-yoga.jpg" alt="حصة بيلاتس" width="700" height="900" loading="lazy"><figcaption>حصص البنات</figcaption></figure>
+      </div>
     </div>
   </section>
 
-  <!-- ===== شريط المميزات ===== -->
-  <section class="features" id="features"></section>
+  <!-- ===== مميزات ===== -->
+  <section class="facts">
+    <div class="wrap facts-in">
+      <div class="fact">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div><b>مواعيد منفصلة</b><span>شباب الصبح، بنات بعد العصر</span></div>
+      </div>
+      <div class="fact">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 10c4 0 7 2 7 4.5V21H5v-3.5C5 15 8 13 12 13z"/></svg></span>
+        <div><b>مدربين معتمدين</b><span>متابعة للتمرين والتغذية</span></div>
+      </div>
+      <div class="fact">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l2 6 4-14 2 8h6"/></svg></span>
+        <div><b>حصص جماعية</b><span>زومبا، بيلاتس، كروس فيت</span></div>
+      </div>
+      <div class="fact">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <div><b>أول حصة مجانًا</b><span>جرّب قبل ما تشترك</span></div>
+      </div>
+    </div>
+  </section>
 
   <!-- ===== الباقات ===== -->
-  <section class="block" id="packages">
-    <div class="sec-head">
-      <h2>الباقات</h2>
-      <span class="sec-count" id="pkgCount"></span>
+  <section class="sec" id="packages">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">الاشتراكات</span>
+          <h2>الباقات</h2>
+          <p>الأسعار بالجنيه المصري — الاشتراك بيبدأ من التاريخ اللي تختاره.</p>
+        </div>
+      </div>
+      <div class="pkgs" id="pkgGrid"></div>
     </div>
-    <div class="pkgs" id="pkgGrid"></div>
   </section>
 
-  <!-- ===== جدول الحصص ===== -->
-  <section class="block" id="schedule">
-    <div class="sec-head">
-      <h2>جدول الحصص</h2>
-      <span class="sec-count" id="clsCount"></span>
+  <!-- ===== الحصص ===== -->
+  <section class="sec" id="schedule" style="padding-top:6px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">الجدول الأسبوعي</span>
+          <h2>جدول الحصص</h2>
+          <p>اختار اليوم وشوف الحصص والمدرب والفرع.</p>
+        </div>
+        <span class="sec-link" id="clsCount"></span>
+      </div>
+      <div class="sched-wrap">
+        <div class="days" id="dayChips"></div>
+        <div id="clsList"></div>
+      </div>
     </div>
-    <div class="chips" id="dayChips" role="tablist" aria-label="أيام الأسبوع"></div>
-    <div class="sched" id="schedList"></div>
   </section>
 
   <!-- ===== المدربين ===== -->
-  <section class="block" id="coaches">
-    <div class="sec-head">
-      <h2>المدربين</h2>
-      <span class="sec-count" id="coachCount"></span>
-    </div>
-    <div class="coaches" id="coachGrid"></div>
-  </section>
-
-  <!-- ===== فورم الاشتراك ===== -->
-  <section class="block" id="join">
-    <h2>اشترك في دقيقة</h2>
-    <p class="block-text">اكتب اسمك ورقمك واختار الباقة والتاريخ، وهنبعتلك تأكيد على واتساب ونحجزلك مكانك.</p>
-
-    <div class="join-card">
-      <div class="field">
-        <label for="jPkg">الباقة</label>
-        <select id="jPkg"></select>
+  <section class="sec" id="coaches" style="padding-top:6px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">الفريق</span>
+          <h2>المدربين</h2>
+          <p>كل مدرب متخصص في نوع تمرين، وتقدر تختار مدربك وقت الاشتراك.</p>
+        </div>
+        <span class="sec-link" id="coachCount"></span>
       </div>
-      <div class="field-row">
-        <div class="field"><label for="jName">الاسم</label><input id="jName" type="text" placeholder="اسمك" autocomplete="name"></div>
-        <div class="field"><label for="jPhone">رقم الموبايل</label><input id="jPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel" dir="ltr"></div>
-      </div>
-      <div class="field-row">
-        <div class="field"><label for="jStart">تبدأ امتى؟</label><input id="jStart" type="date"></div>
-        <div class="field"><label for="jTrainer">مدرب تحبه؟ <span class="opt">(اختياري)</span></label><select id="jTrainer"><option value="">مش مهم</option></select></div>
-      </div>
-      <div class="field"><label for="jBranch">الفرع</label><select id="jBranch"></select></div>
-      <div class="field"><label for="jNote">ملاحظات <span class="opt">(اختياري)</span></label><input id="jNote" type="text" placeholder="مثلاً: بتمرن بعد الشغل"></div>
-
-      <div class="sum">
-        <div class="sum-row"><span>الباقة</span><b id="sumPkg">—</b></div>
-        <div class="sum-row"><span>المدة</span><b id="sumDur">—</b></div>
-        <div class="total-row"><span>السعر</span><b id="sumPrice">—</b></div>
-      </div>
-
-      <p class="form-err" id="joinErr" hidden></p>
-      <button class="btn btn-wa big" id="joinBtn" type="button">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.9.52 3.68 1.44 5.2L2 22l5.1-1.6a9.8 9.8 0 0 0 4.94 1.34h.01c5.44 0 9.84-4.4 9.84-9.84C21.89 6.4 17.49 2 12.04 2Zm5.76 13.9c-.24.68-1.4 1.3-1.93 1.35-.5.05-.98.22-3.36-.7-2.86-1.12-4.68-4.05-4.82-4.24-.14-.2-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.26-.29.57-.36.77-.36l.55.01c.18 0 .42-.07.65.5.24.57.82 1.99.9 2.13.07.15.12.32.02.51-.1.2-.15.32-.3.49-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2 1.11.99 2.05 1.3 2.34 1.44.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.13.07.73-.17 1.41Z"/></svg>
-        ابعت الاشتراك على واتساب
-      </button>
-      <p class="wa-note">هيتفتح واتساب برسالة فيها بياناتك والباقة — راجعها وابعتها.</p>
-      <p class="order-no" id="subNo" hidden></p>
+      <div class="coaches" id="coachGrid"></div>
     </div>
   </section>
 
-  <!-- ===== تتبع الاشتراك ===== -->
-  <section class="block" id="track" hidden>
-    <h2>تتبع اشتراكك</h2>
-    <p class="block-text">اكتب رقم الاشتراك (زي GYM-1042) ورقم الموبايل اللي اشتركت بيه، ونقولك الاشتراك واقف فين.</p>
-    <div class="track-form">
-      <div class="field"><label for="tNo">رقم الاشتراك</label>
-        <input id="tNo" type="text" placeholder="GYM-1042" autocomplete="off" spellcheck="false" dir="ltr"></div>
-      <div class="field"><label for="tPhone">رقم الموبايل</label>
-        <input id="tPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel" dir="ltr"></div>
-      <button class="btn btn-dark" type="button" id="tBtn">اعرف حالة الاشتراك</button>
+  <!-- ===== المكان ===== -->
+  <section class="sec" id="place" style="padding-top:6px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">جولة سريعة</span>
+          <h2>المكان</h2>
+          <p>أجهزة حديد وكارديو، منطقة حصص، ومنطقة استراحة.</p>
+        </div>
+      </div>
+      <div class="gallery">
+        <figure><img src="assets/img/g-gym2.jpg" alt="قاعة الأجهزة" width="1200" height="800" loading="lazy"><figcaption>قاعة الأجهزة</figcaption></figure>
+        <figure><img src="assets/img/g-cardio.jpg" alt="أجهزة الكارديو" width="700" height="500" loading="lazy"><figcaption>الكارديو</figcaption></figure>
+        <figure><img src="assets/img/g-barbell.jpg" alt="تمرين البار" width="700" height="500" loading="lazy"><figcaption>منطقة الحديد</figcaption></figure>
+        <figure><img src="assets/img/g-boxing.jpg" alt="تدريب ملاكمة" width="700" height="500" loading="lazy"><figcaption>الملاكمة</figcaption></figure>
+        <figure><img src="assets/img/g-trainer.jpg" alt="تدريب شخصي" width="700" height="500" loading="lazy"><figcaption>تدريب شخصي</figcaption></figure>
+      </div>
     </div>
-    <div class="track-out" id="tOut" hidden></div>
+  </section>
+
+  <!-- ===== الحجز ===== -->
+  <section class="book" id="join">
+    <div class="wrap book-in">
+      <div>
+        <span class="sec-kicker" style="color:#e79a72">ابدأ النهاردة</span>
+        <h2>احجز حصتك التجريبية المجانية</h2>
+        <p>اكتب اسمك ورقمك واختار الباقة والفرع، وهنبعتلك تأكيد على واتساب ونحجزلك ميعاد أول حصة. مفيش دفع أونلاين — بتدفع في الصالة.</p>
+        <ul class="book-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> أول حصة تجريبية مجانًا من غير التزام.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> الاشتراك بيبدأ من التاريخ اللي تختاره.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> تقدر تجمّد الاشتراك في حالة السفر أو المرض.</li>
+        </ul>
+      </div>
+
+      <div class="book-card" id="bookCard">
+        <h3>بيانات الحجز</h3>
+        <p class="hint">كل البيانات دي بتروح على واتساب الصالة للتأكيد.</p>
+        <form id="bookForm" novalidate>
+          <div class="field">
+            <label for="bPkg">الباقة</label>
+            <select id="bPkg"></select>
+          </div>
+          <div class="form-2" style="margin-bottom:12px">
+            <div class="field"><label for="bName">الاسم</label><input id="bName" type="text" placeholder="اسمك" autocomplete="name"></div>
+            <div class="field"><label for="bPhone">الموبايل</label><input id="bPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr" autocomplete="tel"></div>
+          </div>
+          <div class="form-2" style="margin-bottom:12px">
+            <div class="field"><label for="bStart">تبدأ امتى؟</label><input id="bStart" type="date"></div>
+            <div class="field"><label for="bBranch">الفرع</label><select id="bBranch"></select></div>
+          </div>
+          <div class="field">
+            <label for="bTrainer">مدرب تحبه؟ <span class="opt">(اختياري)</span></label>
+            <select id="bTrainer"><option value="">مش مهم</option></select>
+          </div>
+          <div class="sum">
+            <div class="sum-row"><span>الباقة</span><b id="sumPkg">—</b></div>
+            <div class="sum-row"><span>المدة</span><b id="sumDur">—</b></div>
+            <div class="sum-row total"><span>السعر</span><b id="sumPrice">—</b></div>
+          </div>
+          <p class="form-err" id="bookErr" hidden></p>
+          <button class="btn btn-wa btn-block" type="submit" style="margin-top:6px">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.9.52 3.68 1.44 5.2L2 22l5.1-1.6a9.8 9.8 0 0 0 4.94 1.34c5.44 0 9.84-4.4 9.84-9.84C21.89 6.4 17.49 2 12.04 2Zm5.76 13.9c-.24.68-1.4 1.3-1.93 1.35-.5.05-.98.22-3.36-.7-2.86-1.12-4.68-4.05-4.82-4.24-.14-.2-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.26-.29.57-.36.77-.36l.55.01c.18 0 .42-.07.65.5.24.57.82 1.99.9 2.13.07.15.12.32.02.51-.1.2-.15.32-.3.49-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2 1.11.99 2.05 1.3 2.34 1.44.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.13.07.73-.17 1.41Z"/></svg>
+            ابعت الحجز على واتساب
+          </button>
+          <p class="wa-note">هيتفتح واتساب برسالة فيها بياناتك والباقة — راجعها وابعتها.</p>
+        </form>
+      </div>
+    </div>
   </section>
 
   <!-- ===== تواصل ===== -->
-  <section class="block" id="contact">
-    <h2>تواصل</h2>
-    <p class="block-text">عندك سؤال عن الباقات أو الحصص؟ كلمنا على واتساب أو تعالى الصالة.</p>
-    <div class="contact-actions">
-      <a class="btn btn-wa" id="waLink" target="_blank" rel="noopener">واتساب</a>
-      <a class="btn btn-ghost" id="telLink">اتصل بينا</a>
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">تعالى أو كلمنا</span>
+          <h2>تواصل</h2>
+          <p>عندك سؤال عن الباقات أو الحصص؟ كلمنا على واتساب أو تعالى الصالة.</p>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>بيانات الصالة</h3>
+          <div class="info-row">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <div><b>العنوان</b><span id="cAddr">مدخل كفر منصور — بني سويف</span></div>
+          </div>
+          <div class="info-row">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><b>المواعيد</b><span id="cHours">شباب: ٦ ص – ٤ م · بنات: ٤ م – ١٠ م (السبت–الخميس)</span></div>
+          </div>
+          <div class="info-row">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h5l2 5-3 2a12 12 0 0 0 4 4l2-3 5 2v5a2 2 0 0 1-2 2A16 16 0 0 1 2 7a2 2 0 0 1 2-2Z"/></svg></span>
+            <div><b>الموبايل</b><span id="cPhone" dir="ltr">+20 100 000 0000</span></div>
+          </div>
+          <div style="display:flex; gap:9px; margin-top:16px; flex-wrap:wrap">
+            <a class="btn btn-wa btn-sm" id="waContact" href="#" target="_blank" rel="noopener">واتساب</a>
+            <a class="btn btn-ghost btn-sm" id="telContact" href="#">اتصل بينا</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>الفروع</h3>
+          <div class="branch"><b>فرع الشباب</b><span>من ٦ صباحًا لـ ٤ عصرًا — أجهزة حديد وكارديو ومنطقة ملاكمة.</span></div>
+          <div class="branch"><b>فرع البنات</b><span>من ٤ عصرًا لـ ١٠ مساءً — حصص زومبا وبيلاتس وكارديو مع مدربات.</span></div>
+          <div class="branch"><b>الجمعة</b><span>مقفول — الحصص بتبدأ من السبت.</span></div>
+        </div>
+      </div>
     </div>
-    <p class="area" id="areaLine"></p>
-    <p class="area" id="hoursLine"></p>
   </section>
+
 </main>
 
 <footer class="ftr">
-  <div class="ftr-brand" id="ftrBrand">مسار جيم</div>
-  <p class="ftr-line" id="ftrLine"></p>
-  <p class="ftr-small">الأسعار بالجنيه المصري.</p>
-  <p class="ftr-small"><a href="admin.html" style="color:inherit;text-decoration:underline;opacity:.75">إدارة الصالة</a></p>
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <div class="ftr-brand">
+          <span class="brand-mark" id="ftrMark">B</span>
+          <div><strong id="ftrBrand">BARAA GYM</strong><small>صالة رياضية — كفر منصور</small></div>
+        </div>
+        <p>فرعين للشباب والبنات، أجهزة حديد وكارديو، وحصص جماعية كل يوم مع مدربين معتمدين.</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul>
+          <li><a href="#packages">الباقات</a></li>
+          <li><a href="#schedule">جدول الحصص</a></li>
+          <li><a href="#coaches">المدربين</a></li>
+          <li><a href="#join">احجز تجريبية</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>مواعيد</h4>
+        <ul>
+          <li><span>شباب: ٦ ص – ٤ م</span></li>
+          <li><span>بنات: ٤ م – ١٠ م</span></li>
+          <li><span>السبت – الخميس</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><a id="waFoot" href="#" target="_blank" rel="noopener">واتساب</a></li>
+          <li><a id="telFoot" href="#">اتصال</a></li>
+          <li><span id="ftrAddr">مدخل كفر منصور — بني سويف</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <span>© <span id="year">2026</span> BARAA GYM — نسخة تجريبية للعرض. رقم الواتساب بيتحط بعد الشراء.</span>
+      <span><a href="admin.html">إدارة الصالة</a></span>
+    </div>
+  </div>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="data/config.js?v=2"></script>
-<script src="data/fallback.js?v=2"></script>
-<script src="assets/app.js?v=2"></script>
+<script src="data/config.js?v=3"></script>
+<script src="data/fallback.js?v=3"></script>
+<script src="data/photos.js?v=3"></script>
+<script src="assets/site.js?v=3"></script>
 </body>
 </html>
